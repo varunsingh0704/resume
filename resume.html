@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">Your Name</div>
+    <nav>
+      <a href="index.html" class="nav-link">Bio</a>
+      <a href="resume.html" class="nav-link active">Resume</a>
+    </nav>
+  </header>
+
+  <main class="content">
+    <section class="card">
+      <div class="resume-header">
+        <div>
+          <h1>Varun Singh</h1>
+          <p>Web Developer</p>
+        </div>
+        <div class="resume-meta">
+          <p>Bengaluru, India</p>
+          <p><a href="mailto:you@example.com">varunsingh1w@gmail.com</a></p>
+          <p><a href="tel:+1234567890">+91 6392194542</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid two-col">
+      <div class="card">
+        <h2>Experience</h2>
+        <div class="item">
+          <div>
+            <h3>Job Title — Company</h3>
+            <p class="muted">2023 — Present</p>
+          </div>
+          <ul>
+            <li>Key achievement or responsibility one.</li>
+            <li>Key achievement or responsibility two.</li>
+            <li>Key achievement or responsibility three.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <div>
+            <h3>Previous Role — Company</h3>
+            <p class="muted">2021 — 2023</p>
+          </div>
+          <ul>
+            <li>Achievement one.</li>
+            <li>Achievement two.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Education</h2>
+        <div class="item">
+          <h3>BE — JSS Academy of Technical Education, Bengaluru</h3>
+          <p class="muted">2023 — 2027</p>
+          <p>8.5 CGPA</p>
+        </div>
+        <h2>Certifications</h2>
+        <ul>
+          <li>Bits and Bytes of Computer Networking</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="grid two-col">
+      <div class="card">
+        <h2>Skills</h2>
+        <ul class="pill-list">
+          <li>JavaScript</li>
+          <li>jQuery</li>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>Git</li>
+          <li>REST APIs</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Highlights</h2>
+        <ul class="checklist">
+          <li>Resume</li>
+          <li>Registration Form</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Projects</h2>
+      <div class="projects">
+        <article>
+          <h3>Project Alpha</h3>
+          <p>Registration Form</p>
+          <div class="meta">
+            <span>Tech: React, Node</span>
+            <a href="#" class="small-link">View</a>
+          </div>
+        </article>
+        <article>
+          <h3>Project Beta</h3>
+          <p>Resume</p>
+          <div class="meta">
+            <span>Tech: Python, SQL</span>
+            <a href="#" class="small-link">View</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>&copy; <span id="year"></span> Your Name. All rights reserved.</small>
+  </footer>
+</body>
+</html>
+

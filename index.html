@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume & Bio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">Varun Singh</div>
+    <nav>
+      <a href="index.html" class="nav-link active">Bio</a>
+      <a href="resume.html" class="nav-link">Resume</a>
+    </nav>
+  </header>
+
+  <main class="content">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Hello, I am</p>
+        <h1>Varun Singh</h1>
+        <p class="lede">Aspiring Web Developer</p>
+        <div class="actions">
+          <a class="btn primary" href="resume.html">View Resume</a>
+          <a class="btn ghost" href="#contact">Contact</a>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Quick Facts</h3>
+        <ul class="facts">
+          <li><strong>Location:</strong> Bengaluru, Karnataka</li>
+          <li><strong>Role:</strong> Full-Stack Web Developer</li>
+          <li><strong>Focus:</strong> Core Web Development Skills</li>
+          <li><strong>Interests:</strong>Detail-oriented and eager to grow as a developer through hands-on practice and challenges.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="grid two-col">
+      <div class="card">
+        <h2>Bio</h2>
+        <p>
+            I am an aspiring web developer currently building a strong foundation in HTML, CSS, and JavaScript. I enjoy creating simple, functional, and user-friendly web interfaces while continuously improving my skills through projects and practice. I’m particularly motivated by solving real-world problems through clean design and efficient code. I am now looking for opportunities to work on practical web development projects that help me grow into a full-stack role.
+        </p>
+        <p>
+            Recently, I built a multi-page personal portfolio website that showcases my resume, bio-data, and interactive UI features. One of my recent achievements is consistently improving my development skills by completing hands-on web projects every week. I’m comfortable working with HTML, CSS, JavaScript, and jQuery, and I enjoy turning simple ideas into clean, functional web experiences. Outside of coding, I love exploring new tools, learning in public, and steadily working toward becoming a full-stack developer.
+        </p>
+      </div>
+      <div class="card">
+        <h2>Skills</h2>
+        <ul class="pill-list">
+          <li>HTML/CSS</li>
+          <li>JavaScript</li>
+          <li>jQuery</li>
+          <li>React</li>
+          <li>Node.js</li>
+          <li>SQL</li>
+          <li>Python</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Projects</h2>
+      <div class="projects">
+        <article>
+          <h3>Project One</h3>
+          <p>I built a multi-page personal portfolio website featuring my resume, bio-data, and interactive elements to create a structured online presence. The goal was to practice real-world web development fundamentals—HTML, CSS, and JavaScript—while creating something useful for academic and professional use. This project helped me improve my UI design skills, understand page structuring, and gain confidence in deploying websites online.</p>
+          <div class="meta">
+            <span>Tech: HTML, CSS, JS</span>
+            <a href="#" class="small-link">View</a>
+          </div>
+        </article>
+        <article>
+          <h3>Project Two</h3>
+          <p>Developed an online registration form using HTML, CSS, JavaScript, jQuery, and PHP to handle user input and display submitted data dynamically. This project strengthened my understanding of form validation, backend processing, and user experience flow. Result: Achieved a fully functional submission system with 100% accurate data capture during testing.</p>
+          <div class="meta">
+            <span>Tech: React, API</span>
+            <a href="#" class="small-link">View</a>
+          </div>
+        </article>
+        <article>
+          <h3>Project Three</h3>
+          <p>Created a responsive landing page optimized for both mobile and desktop using modern CSS techniques and lightweight JavaScript interactions. The project focused on clean layout structure, accessibility, and fast load performance. This helped improve page responsiveness scores and strengthened my understanding of real-world UI/UX design principles.</p>
+          <div class="meta">
+            <span>Tech: Node, DB</span>
+            <a href="#" class="small-link">View</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact</h2>
+      <form id="contact-form" class="stack">
+        <label>
+          Name
+          <input type="text" name="name" required>
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" required>
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="4" required></textarea>
+        </label>
+        <button type="submit" class="btn primary">Send</button>
+        <p id="contact-status" class="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>&copy; <span id="year"></span> Your Name. All rights reserved.</small>
+  </footer>
+</body>
+</html>
+
